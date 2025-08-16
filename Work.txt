@@ -1,0 +1,15 @@
+
+IEEE/ACM Transactions on Networking with Blockchain,Issue Date:20.April.2023
+
+
+A Secure and Intelligent Data Sharing Scheme for UAV Assisted Disaster Rescue
+
+
+fid	
+location	
+victim_text	
+Rescue_Type
+hashcode
+
+
+
